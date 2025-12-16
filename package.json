@@ -1,0 +1,19 @@
+{
+    "name": "@ninelives/web-guard",
+    "version": "0.1.0",
+    "description": "Lightweight edge guard for Sveltekit projects to block common bot and scanner junk paths.",
+    "type": "module",
+    "license": "MIT",
+    "exports": {
+        "./sveltekit": "./sveltekit/blockJunkPaths.js"
+    },
+    "keywords": [
+        "sveltekit",
+        "security",
+        "vercel",
+        "edge",
+        "middleware",
+        "bot-protection"
+    ],
+    "author": "Nine Lives Development"
+}
